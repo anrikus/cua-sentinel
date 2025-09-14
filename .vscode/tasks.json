@@ -1,0 +1,51 @@
+{
+    "tasks": [
+        {
+            "args": [
+                "sync"
+            ],
+            "command": "uv",
+            "group": "build",
+            "label": "uv-sync",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "clear": false,
+                "echo": true,
+                "focus": false,
+                "panel": "shared",
+                "reveal": "always",
+                "showReuseMessage": true
+            },
+            "problemMatcher": [],
+            "type": "shell"
+        },
+        {
+            "args": [
+                "pip",
+                "install",
+                "-e",
+                "."
+            ],
+            "command": "uv",
+            "dependsOn": "uv-sync",
+            "group": "build",
+            "label": "install-editable",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "presentation": {
+                "clear": false,
+                "echo": true,
+                "focus": false,
+                "panel": "shared",
+                "reveal": "always",
+                "showReuseMessage": true
+            },
+            "problemMatcher": [],
+            "type": "shell"
+        }
+    ],
+    "version": "2.0.0"
+}

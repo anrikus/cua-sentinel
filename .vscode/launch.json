@@ -2,11 +2,13 @@
     "configurations": [
         {
             "console": "integratedTerminal",
+            "module": "cuasentinel.sentinel",
             "name": "sentinel.py",
-            "program": "sentinel.py",
+            "preLaunchTask": "install-editable",
+            "python": "${workspaceFolder}/.venv/bin/python",
             "request": "launch",
             "type": "debugpy"
         },
     ],
-    "version": "0.1.0"
+    "version": "0.2.0"
 }
